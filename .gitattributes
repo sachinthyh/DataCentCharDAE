@@ -1,0 +1,7 @@
+# Force LF for notebooks to prevent the CRLF warning
+*.ipynb text eol=lf
+*.out text eol=lf
+*err text eol=lf
+
+# Use auto-detection for everything else
+* text=auto
