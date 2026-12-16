@@ -5,13 +5,13 @@ This repository contains the data pipeline, training scripts (GPU accelerated), 
 ## Citation
 If you *use* this code or find our work *helpful* in your research, please consider *citing* our paper:
 
-> S. Viththarachchige, S. Rajendran, V. Aravinthan, and L. Karunaratne, "Bottom-Up Dynamic Load Characterization of AI Data Centers Using Differential-Algebraic Equations," in *2026 IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm)*, College Station, TX, USA, 2026.
+> S. Viththarachchige, S. Rajendran, and L. Karunaratne, "Bottom-Up Dynamic Load Characterization of AI Data Centers Using Differential-Algebraic Equations," in *2026 IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm)*, College Station, TX, USA, 2026.
 
 **BibTeX:**
 ```bibtex
 @inproceedings{sachinth2026bottomup,
   title={Bottom-{U}p {D}ynamic {L}oad {C}haracterization of {AI} {D}ata {C}enters {U}sing {D}ifferential-{A}lgebraic {E}quations},
-  author={Viththarachchige, Sachinth and Rajendran, Sarangan and Aravinthan, Visvakumar and Karunaratne, Lilan},
+  author={Viththarachchige, Sachinth and Rajendran, Sarangan and Karunaratne, Lilan},
   booktitle={2026 {IEEE} International Conference on Communications, Control, and Computing Technologies for Smart Grids ({SmartGridComm})},
   address={College {S}tation, {TX}, {USA}},
   year=2026
